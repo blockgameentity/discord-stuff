@@ -28,6 +28,16 @@
     color: var(--primary-860);
 }
 
+#app-mount > div.appAsidePanelWrapper__714a6 > div.notAppAsidePanel__9d124 > div.app_b1f720 > div > div.layers__1c917.layers_a23c37 > div > div > div > div > div.chat__52833 > div.wrapper_bd2abe.noChat_ce920d.video__85ac2 > div.callContainer_cbde45.theme-dark > div > div.videoControls__40f61 > div.bottomControls__8bd89.controlSection_daa0d5 > div.flex_f5fbb7.horizontal__992f6.justifyCenter__4080c.alignCenter__84269.noWrap__5c413 > div.wrapper__3f3a7 > div:nth-child(1) > div > div.white__10e89 {
+    background: var(--white-500);
+    color: var(--primary-860);
+}
+
+#app-mount > div.appAsidePanelWrapper__714a6 > div.notAppAsidePanel__9d124 > div.app_b1f720 > div > div.layers__1c917.layers_a23c37 > div > div > div > div > div.chat__52833 > div.wrapper_bd2abe.noChat_ce920d.video__85ac2 > div.callContainer_cbde45.theme-dark > div > div.videoControls__40f61 > div.bottomControls__8bd89.controlSection_daa0d5 > div.flex_f5fbb7.horizontal__992f6.justifyCenter__4080c.alignCenter__84269.noWrap__5c413 > div.wrapper__3f3a7 > div:nth-child(1) > div > div.primaryDark__6b700 {
+    background: var(--primary-630);
+    color: var(--white-500);
+}
+
 #app-mount > div.appAsidePanelWrapper__714a6 > div.notAppAsidePanel__9d124 > div.app_b1f720 > div > div.layers__1c917.layers_a23c37 > div > div > div > div > div.chat__52833 > div.wrapper_bd2abe.minimum_ebf000 > div.callContainer_cbde45 > div > div.videoControls__40f61 > div.bottomControls__8bd89.controlSection_daa0d5 > div.flex_f5fbb7.horizontal__992f6.justifyCenter__4080c.alignCenter__84269.noWrap__5c413 > div.wrapper__3f3a7 > div:nth-child(1) > div > div {
     background: var(--white-500);
     color: var(--primary-860);
