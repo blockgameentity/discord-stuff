@@ -1,0 +1,38 @@
+/**
+* @name Extras
+* @version 1.0.0
+* @description Some snippets pulled together that I personally use
+* @author desu
+*/
+
+@import url("https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/source.min.css");
+@import url("https://raw.githubusercontent.com/Blisterexe/shiggy-loader/main/main.css");
+@import url("https://discord-extensions.github.io/modern-indicators/src/source.css");
+@import url("https://raw.githubusercontent.com/MrDiamondDog/noUglyIconsTheme/master/theme.css");
+@import url("https://minidiscordthemes.github.io/SettingsIcons/main.min.css");
+
+:root {
+    --settingsicons: 1;
+    --si-size: 18px;
+    --si-gap: 14px;
+}
+
+/*
+    Hides most of the Nitro crap
+    Also hides the "new here" message
+*/
+[aria-label="Send a gift"], [data-list-item-id="private-channels-uid_18___nitro"],
+[data-list-item-id="private-channels-uid_1227___shop"], [data-list-item-id="private-channels-uid_18___shop"], 
+[aria-label="I'm new here, say hi!"] {
+  display: none;
+}
+
+/*
+    "Make decors vanish on hover to see the avatar behind it"
+    https://discord.com/channels/1015060230222131221/1028106818368589824/1183780722524291083
+*/
+[class^=avatar_]:hover + [class^=avatarDecoration_],
+[class^=avatar_]:hover [class^=avatarDecoration_]
+ { opacity: 0 !important; }
+[class^=avatarDecoration_]
+ { transition: .3s opacity; }
