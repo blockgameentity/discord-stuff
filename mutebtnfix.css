@@ -4,6 +4,7 @@
 * @description Inverts the mute button
 * @author desu
 */
+
 .colorable_c84c4c.white__10e89[aria-label="Mute"], .colorable_c84c4c.white__10e89[aria-label="Mute"] .centerIcon__6075a {
     color: var(--white-500);
 }

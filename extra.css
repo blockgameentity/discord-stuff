@@ -21,8 +21,9 @@
     Hides most of the Nitro crap
     Also hides the "new here" message
 */
-[aria-label="Send a gift"], [data-list-item-id="private-channels-uid_18___nitro"],
-[data-list-item-id="private-channels-uid_1227___shop"], [data-list-item-id="private-channels-uid_18___shop"], 
+[aria-label="Send a gift"],
+[data-list-item-id^="private-channels-uid_"][data-list-item-id$="___nitro"],
+[data-list-item-id^="private-channels-uid_"][data-list-item-id$="___shop"], 
 [aria-label="I'm new here, say hi!"] {
   display: none;
 }
