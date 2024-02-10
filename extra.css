@@ -24,7 +24,8 @@
 [aria-label="Send a gift"],
 [data-list-item-id^="private-channels-uid_"][data-list-item-id$="___nitro"],
 [data-list-item-id^="private-channels-uid_"][data-list-item-id$="___shop"], 
-[aria-label="I'm new here, say hi!"] {
+[aria-label="I'm new here, say hi!"],
+div [class^="giftButtonContainer__"] {
   display: none;
 }
 
