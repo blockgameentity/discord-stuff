@@ -19,13 +19,14 @@
 
 /*
     Hides most of the Nitro crap
-    Also hides the "new here" message
+    Also hides the "new here" message and profile effects
 */
 [aria-label="Send a gift"],
 [data-list-item-id^="private-channels-uid_"][data-list-item-id$="___nitro"],
 [data-list-item-id^="private-channels-uid_"][data-list-item-id$="___shop"], 
 [aria-label="I'm new here, say hi!"],
-div [class^="giftButtonContainer__"] {
+div [class^="giftButtonContainer__"],
+[class^="profileEffects"] {
   display: none;
 }
 
