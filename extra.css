@@ -37,3 +37,11 @@ div [class^="giftButtonContainer__"],
  { opacity: 0 !important; }
 [class^=avatarDecoration_]
  { transition: .3s opacity; }
+
+/*
+    "Extend badges background if it makes a new line"
+    https://discord.com/channels/1015060230222131221/1028106818368589824/1221680500968652841
+*/
+[class^="profileBadges"][class^="profileBadges"] {
+    flex: none;
+}
