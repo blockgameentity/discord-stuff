@@ -6,8 +6,25 @@
 */
 
 @import url("https://cdn.jsdelivr.net/gh/Overimagine1/old-discord-font/source.min.css");
-@import url("https://raw.githubusercontent.com/Blisterexe/shiggy-loader/main/main.css");
 @import url("https://minidiscordthemes.github.io/SettingsIcons/main.min.css");
+
+/* Viggy loader */
+.container__827e6 video.ready__61f2f {
+    display: none;
+}
+.content_de05de::before {
+    visibility: visible;
+    content: '';
+    display: block;
+    background: url(https://media.discordapp.net/stickers/1217112512374505613.png?size=240);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 128px;
+    height: 128px;
+    margin: auto;
+    margin-bottom: 48px;
+}
 
 :root {
     --settingsicons: 1;
@@ -44,4 +61,40 @@ div [class^="giftButtonContainer__"],
 */
 [class^="profileBadges"][class^="profileBadges"] {
     flex: none;
+}
+
+/*
+    "dim server muted/server deafened icons"
+    https://discord.com/channels/1015060230222131221/1028106818368589824/1232811525727584307
+*/
+[aria-label="Mute"] [aria-hidden="true"],
+[aria-label="Deafen"] [aria-hidden="true"]{
+  opacity: 0.4;
+}
+
+/* Can't remember what this was for */
+.container__686c4 {
+    display: none;
+}
+
+/*
+    "Makes super reactions the same as normal reactions"
+    https://discord.com/channels/1015060230222131221/1028106818368589824/1236326215116263546
+*/
+[class*="reaction"][class*="reactionMe"] {border-color: var(--brand-experiment) !important; background-color: var(--brand-experiment-15a) !important;}
+[class*="reactionCount"] {color: var(--interactive-normal) !important;}
+[class*="effectsWrapper"] {display: none;}
+[class^="burstGlow"], [class*="reaction_"], [class*="reaction"][class*="shakeReaction"] {
+    box-shadow: none !Important; 
+    background: var(--background-secondary) !important;
+    animation: none;
+}
+[class*="hideEmoji"] {opacity: 1;}
+
+/*
+    "fix this mess. somehow discord broke it again lol, same snippet still works"
+    https://discord.com/channels/1015060230222131221/1028106818368589824/1248850157458554910
+*/
+[class*=userPopoutOverlayBackground] {
+    max-height: 60vh;
 }
